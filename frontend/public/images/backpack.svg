@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8f0fe"/>
+      <stop offset="1" stop-color="#c9ddff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="42" fill="url(#g)"/>
+  <circle cx="660" cy="90" r="70" fill="#ffffff" opacity="0.45"/>
+  <circle cx="120" cy="420" r="90" fill="#ffffff" opacity="0.35"/>
+  <text x="400" y="245" text-anchor="middle" font-size="118" font-family="Arial, sans-serif">🎒</text>
+  <text x="400" y="340" text-anchor="middle" font-size="38" font-weight="700" fill="#102a43" font-family="Arial, sans-serif">Backpack</text>
+  <text x="400" y="385" text-anchor="middle" font-size="22" fill="#486581" font-family="Arial, sans-serif">LocalMarket Product</text>
+</svg>

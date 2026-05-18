@@ -1,0 +1,60 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": "p001",
+      "name": "Laptop Gaming",
+      "description": "Laptop performa tinggi untuk kerja, desain, dan gaming.",
+      "price": 15000000,
+      "stock": 8,
+      "category": "Electronics",
+      "image": "/images/laptop.svg"
+    },
+    {
+      "id": "p002",
+      "name": "Headphone Wireless",
+      "description": "Headphone bluetooth dengan suara jernih dan baterai tahan lama.",
+      "price": 750000,
+      "stock": 18,
+      "category": "Audio",
+      "image": "/images/headphone.svg"
+    },
+    {
+      "id": "p003",
+      "name": "Mouse Wireless",
+      "description": "Mouse ergonomis untuk kerja harian dan belajar online.",
+      "price": 150000,
+      "stock": 40,
+      "category": "Accessories",
+      "image": "/images/mouse.svg"
+    },
+    {
+      "id": "p004",
+      "name": "Keyboard Mechanical",
+      "description": "Keyboard nyaman untuk mengetik dan coding.",
+      "price": 520000,
+      "stock": 16,
+      "category": "Accessories",
+      "image": "/images/keyboard.svg"
+    },
+    {
+      "id": "p005",
+      "name": "Smart Watch",
+      "description": "Jam pintar untuk tracking aktivitas dan notifikasi harian.",
+      "price": 680000,
+      "stock": 22,
+      "category": "Wearable",
+      "image": "/images/watch.svg"
+    },
+    {
+      "id": "p006",
+      "name": "Backpack Office",
+      "description": "Tas kerja minimalis dengan slot laptop dan banyak kompartemen.",
+      "price": 300000,
+      "stock": 30,
+      "category": "Fashion",
+      "image": "/images/backpack.svg"
+    }
+  ],
+  "orders": []
+}
